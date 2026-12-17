@@ -1,8 +1,9 @@
-# Домашнее задание №1-2 по React
+# Домашнее задание ч1 по React
 
 **Тема:** Компоненты, стейт, списки, рефы и сайд-эффекты
 
-**Дедлайн:** ____________________
+**Дедлайн:** 28.12.2026
+**Ссылка на гугл-док:** https://docs.google.com/forms/d/e/1FAIpQLSf6iAuCNW1OxL2rw8zTRqbNPv_FDX0r-0SyjmKTh6fJt4iI9w/viewform?usp=publish-editor
 
 ## Цель
 
